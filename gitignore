@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter / editor
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local data and outputs
+/data/
+/test/
+/output/
+weights_v12/
+weights_*/
+sorted_output/
+paper_figs/
+logs/
+
+# Model artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Reports / manifests generated during runs
+preds.csv
+sort_results.csv
+pred_log.csv
+
+# Misc
+*.log
+*.tmp
